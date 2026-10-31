@@ -1,7 +1,7 @@
 {
   "verified_on": "2026-10-22",
   "series_url": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
-  "notes": "Amazon series lists three published Journey titles. Each individual Kindle product was verified with Buy now with 1-Click, and every paperback with In Stock. Books 4–10 remain forthcoming. Covers extracted from current print-ready wraps using each book’s print metadata, excluding spine and bleed. Reader-facing text comes from images-print/cover-copy.txt; no current cover-text.txt exists. Known Network panel markup and all map assets are preserved.",
+  "notes": "Amazon Journey series lists four published titles. Books 1–3 edition verification is retained from October 22; Book 4 Kindle and paperback were individually verified on October 31. Books 5–10 remain forthcoming. The author-supplied B0H8WDL283 link was checked and belongs to The Scarecrows Know Your Name (Seer Frights #2); it is not used for Journey. Current cover export provenance is in data/journey-artwork.json. Reader-facing text and all reader maps are retained.",
   "books": [
     {
       "number": 1,
@@ -11,7 +11,8 @@
       "kindle": "https://www.amazon.com/dp/B0HJ9Y249Y",
       "paperback": "https://www.amazon.com/dp/B0HJCQ6622",
       "source_art": "book01/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book01/images-print/cover-copy.txt"
+      "source_copy": "book01/images-print/cover-copy.txt",
+      "status": "published"
     },
     {
       "number": 2,
@@ -21,7 +22,8 @@
       "kindle": "https://www.amazon.com/dp/B0HJMKLXGK",
       "paperback": "https://www.amazon.com/dp/B0HJSJR6CQ",
       "source_art": "book02/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book02/images-print/cover-copy.txt"
+      "source_copy": "book02/images-print/cover-copy.txt",
+      "status": "published"
     },
     {
       "number": 3,
@@ -31,17 +33,26 @@
       "kindle": "https://www.amazon.com/dp/B0HK11M43B",
       "paperback": "https://www.amazon.com/dp/B0HK1869GB",
       "source_art": "book03/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book03/images-print/cover-copy.txt"
+      "source_copy": "book03/images-print/cover-copy.txt",
+      "status": "published"
     },
     {
       "number": 4,
       "slug": "the-road-through-blackwood",
       "title": "The Road Through Blackwood",
       "cover": "/assets/covers/book04.webp",
-      "kindle": null,
-      "paperback": null,
+      "kindle": "https://www.amazon.com/dp/B0HPY1Y6KK",
+      "paperback": "https://www.amazon.com/dp/B0HPYBK1L9",
       "source_art": "book04/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book04/images-print/cover-copy.txt"
+      "source_copy": "book04/images-print/cover-copy.txt",
+      "status": "published",
+      "announced_on": "2026-10-31",
+      "verified_on": "2026-10-31",
+      "verification": {
+        "kindle": "The Road Through Blackwood: Book 4 of Journey; B. Carter; Kindle Edition; Buy now with 1-Click visible.",
+        "paperback": "The Road Through Blackwood: Book 4 of Journey; B. Carter; Paperback; ISBN 9798950268335; In Stock and Add to Cart visible.",
+        "series": "Journey series page lists four books; both Book 4 edition links match the title."
+      }
     },
     {
       "number": 5,
@@ -51,7 +62,8 @@
       "kindle": null,
       "paperback": null,
       "source_art": "book05/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book05/images-print/cover-copy.txt"
+      "source_copy": "book05/images-print/cover-copy.txt",
+      "status": "forthcoming"
     },
     {
       "number": 6,
@@ -61,7 +73,8 @@
       "kindle": null,
       "paperback": null,
       "source_art": "book06/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book06/images-print/cover-copy.txt"
+      "source_copy": "book06/images-print/cover-copy.txt",
+      "status": "forthcoming"
     },
     {
       "number": 7,
@@ -71,7 +84,8 @@
       "kindle": null,
       "paperback": null,
       "source_art": "book07/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book07/images-print/cover-copy.txt"
+      "source_copy": "book07/images-print/cover-copy.txt",
+      "status": "forthcoming"
     },
     {
       "number": 8,
@@ -81,7 +95,8 @@
       "kindle": null,
       "paperback": null,
       "source_art": "book08/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book08/images-print/cover-copy.txt"
+      "source_copy": "book08/images-print/cover-copy.txt",
+      "status": "forthcoming"
     },
     {
       "number": 9,
@@ -91,7 +106,8 @@
       "kindle": null,
       "paperback": null,
       "source_art": "book09/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book09/images-print/cover-copy.txt"
+      "source_copy": "book09/images-print/cover-copy.txt",
+      "status": "forthcoming"
     },
     {
       "number": 10,
@@ -101,7 +117,9 @@
       "kindle": null,
       "paperback": null,
       "source_art": "book10/images-print/cover-print-ready-no-barcode.png",
-      "source_copy": "book10/images-print/cover-copy.txt"
+      "source_copy": "book10/images-print/cover-copy.txt",
+      "status": "forthcoming"
     }
-  ]
+  ],
+  "updated_on": "2026-10-31"
 }

@@ -11,18 +11,26 @@ from fontTools.ttLib import TTFont
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / '.runtime'), str(ROOT.parent / 'SEERWORLDS_WEB/.runtime')]
 from bs4 import BeautifulSoup
+from journey_publication import load_publication, apply_publication
 
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 def version(p):
     p = p.split('?')[0]
     return p + '?v=' + digest(ROOT / p.lstrip('/'))[:12]
 
-def sync(source, pages_only=False):
+def sync(source, pages_only=False, book_numbers=None):
     records = []
     if not pages_only:
         for folder in ('covers','scenes','fonts'):
             (ROOT / 'assets' / folder).mkdir(exist_ok=True)
+        previous = {}
+        if book_numbers is not None:
+            assert book_numbers and book_numbers.issubset(set(range(1,11))), 'Unknown Journey book number'
+            previous = {b['number']:b for b in json.loads((ROOT/'data/journey-artwork.json').read_text(encoding='utf-8'))['books']}
         for n in range(1,11):
+            if book_numbers is not None and n not in book_numbers:
+                records.append(previous[n])
+                continue
             b = source / f'book{n:02}'
             front = b / 'images-print/cover-front.png'
             art = b / 'images-print/background-art-master.png'
@@ -41,20 +49,23 @@ def sync(source, pages_only=False):
                 'source_cover':front.relative_to(source).as_posix(),'source_cover_sha256':digest(front),
                 'artwork':f'/assets/scenes/book{n:02}.webp','source_art':art.relative_to(source).as_posix(),
                 'source_art_sha256':digest(art)})
-        for name in ('journey-wordmark','journey-map-paper'):
-            im = Image.open(source/f'assets/{name}.png')
-            im.thumbnail((1600,1600),Image.Resampling.LANCZOS)
-            im.save(ROOT/f'assets/{name}.webp',quality=92,method=6)
-        for name in ('AlfaSlabOne-Regular','Charter-Regular','Charter-Italic'):
-            font = TTFont(source/f'fonts/{name}.ttf');font.flavor='woff';font.save(ROOT/f'assets/fonts/{name}.woff')
-        for name in ('AlfaSlabOne-OFL.txt','Charter-LICENSE.txt'):
-            shutil.copyfile(source/'fonts'/name,ROOT/'assets/fonts'/name)
-        for name in ('author','logo'):
-            im=Image.open(source/f'assets/{name}.png');im.thumbnail((900,900),Image.Resampling.LANCZOS)
-            im.save(ROOT/f'assets/{name}.webp',quality=90,method=6)
+        if book_numbers is None:
+            for name in ('journey-wordmark','journey-map-paper'):
+                im = Image.open(source/f'assets/{name}.png')
+                im.thumbnail((1600,1600),Image.Resampling.LANCZOS)
+                im.save(ROOT/f'assets/{name}.webp',quality=92,method=6)
+            for name in ('AlfaSlabOne-Regular','Charter-Regular','Charter-Italic'):
+                font = TTFont(source/f'fonts/{name}.ttf');font.flavor='woff';font.save(ROOT/f'assets/fonts/{name}.woff')
+            for name in ('AlfaSlabOne-OFL.txt','Charter-LICENSE.txt'):
+                shutil.copyfile(source/'fonts'/name,ROOT/'assets/fonts'/name)
+            for name in ('author','logo'):
+                im=Image.open(source/f'assets/{name}.png');im.thumbnail((900,900),Image.Resampling.LANCZOS)
+                im.save(ROOT/f'assets/{name}.webp',quality=90,method=6)
         (ROOT/'data/journey-artwork.json').write_text(json.dumps({'source':str(source),'books':records},indent=2)+'\n',encoding='utf-8')
     else:
         records=json.loads((ROOT/'data/journey-artwork.json').read_text())['books']
+    publication, details = load_publication()
+    sizes = {book['number']:book['size'] for book in records}
     # Version the stylesheet's local artwork before versioning HTML references.
     for css in (ROOT/'assets/site.css',ROOT/'assets/journey-cover-theme.css'):
         raw=css.read_text(encoding='utf-8')
@@ -72,22 +83,18 @@ def sync(source, pages_only=False):
         if hero:
             hero.clear();img=soup.new_tag('img',src='/assets/journey-wordmark.webp',alt='Journey');img['width']=1000;img['height']=273;hero.append(img)
             soup.select_one('.hero-tagline').string='The road did not end.'
-        # Shelf visibility follows the verified publication record: books 1–3.
+        # Publication records drive shelves, edition buttons and announcements.
+        apply_publication(soup, page, publication, details, version, sizes)
         for shelf in soup.select('.books-row,.books-grid'):
-            for card in list(shelf.find_all(recursive=False)):
-                image=card.select_one('img[src*="/covers/book"]')
-                if image and int(re.search(r'book(\d+)',image['src'])[1])>3:card.decompose()
             if not shelf.find_next_sibling(class_='development-notice'):
                 notice=soup.new_tag('aside',attrs={'class':'development-notice'})
-                notice.append(BeautifulSoup('<p class="eyebrow">The road continues</p><h3>More books in development</h3><p>Sam’s journey continues beyond the first three books. Further adventures are planned; publication news will appear here.</p><a href="/news/">Follow the news →</a>','html.parser'))
+                notice.append(BeautifulSoup('<p class="eyebrow">The road continues</p><h3>More books in development</h3><p>Sam’s journey continues. Further adventures are in development; publication news will appear here.</p><a href="/news/">Follow the news →</a>','html.parser'))
                 shelf.insert_after(notice)
         if page==ROOT/'index.html':
             head=soup.select_one('.books-row').parent.select_one('.section-head')
             head.select_one('.eyebrow').string='Published books'
             head.select_one('h2').string='Start where the road begins.'
             for a in head.parent.select('a.text-link'):a.string='View published books →'
-        note=soup.select_one('.catalog-note')
-        if note:note.string='The first three Journey books are published in Kindle and paperback. Read them in order, beginning with Mile Twenty-Four.'
         # Use each book's own illustration above its detail page.
         cover=soup.select_one('img.book-cover')
         if cover:
@@ -113,8 +120,12 @@ def sync(source, pages_only=False):
             url=el['content'];p='/'+url.split('/',3)[-1].split('?')[0]
             if (ROOT/p.lstrip('/')).is_file():el['content']='https://'+(ROOT/'CNAME').read_text().strip()+version(p)
         page.write_text(str(soup),encoding='utf-8',newline='\n')
-    print(f'Updated {len(records)} cover designs and all Journey pages.')
+    exported = 0 if pages_only else len(book_numbers) if book_numbers else len(records)
+    print(f'Updated Journey pages: {sum(b["published"] for b in publication)} published titles; {exported} artwork exports.')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--source',type=Path,default=Path('C:/SEERJOURNEYS'));parser.add_argument('--pages-only',action='store_true')
-    args=parser.parse_args();sync(args.source,args.pages_only)
+    parser.add_argument('--book',type=int,action='append',help='Refresh artwork for just this book; repeat to select multiple books')
+    args=parser.parse_args()
+    if args.book and args.pages_only:parser.error('--book cannot be combined with --pages-only')
+    sync(args.source,args.pages_only,set(args.book) if args.book else None)
