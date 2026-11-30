@@ -1,5 +1,28 @@
 # JOURNEY Website
 
+## Current publication status — November 30, 2026
+
+Journey is complete. All ten books are published in Kindle and paperback,
+confirmed by the author. The home shelf, catalog, book statuses, footer, metadata,
+spoiler notice, and News page reflect the complete series. Development notices
+are removed. Read the books in order, following Sam from age ten to nineteen.
+
+`publication-sources.json` owns the completion flag, confirmation date, book
+statuses, and Amazon links. The author supplied the Kindle and paperback Journey
+series listings. Direct edition links for Books 1–4 are retained; Books 5–10 use
+clearly labeled links to the format-specific series listings, where readers choose
+the relevant title. Individual ASINs for those editions were not independently
+retrieved. Add confirmed direct edition URLs and remove `edition_link_scope` when
+those URLs are available.
+
+All ten covers and their corresponding scenes are refreshed from the latest
+`C:/SEERJOURNEYS/bookNN/images-print` exports with cache-versioned asset URLs.
+Run `python scripts/sync_journey_artwork.py --source C:/SEERJOURNEYS` to refresh
+all artwork and publication pages, or add `--pages-only` to update pages using the
+current artwork. These commands preserve the complete-series status and the
+seven-series publisher navigation. No source books are rebuilt or modified.
+Deployment, GitHub, and validation remain with the owner.
+
 Static production-ready website inspired structurally by the supplied Seer Worlds site, rebuilt with a distinct **Journey** identity.
 
 **Series name:** Journey  

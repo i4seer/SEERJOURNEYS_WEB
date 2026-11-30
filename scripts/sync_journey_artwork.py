@@ -65,6 +65,7 @@ def sync(source, pages_only=False, book_numbers=None):
     else:
         records=json.loads((ROOT/'data/journey-artwork.json').read_text())['books']
     publication, details = load_publication()
+    complete = json.loads((ROOT/'publication-sources.json').read_text(encoding='utf-8')).get('series_complete', False) and all(b['published'] for b in publication)
     sizes = {book['number']:book['size'] for book in records}
     # Version the stylesheet's local artwork before versioning HTML references.
     for css in (ROOT/'assets/site.css',ROOT/'assets/journey-cover-theme.css'):
@@ -86,15 +87,15 @@ def sync(source, pages_only=False, book_numbers=None):
         # Publication records drive shelves, edition buttons and announcements.
         apply_publication(soup, page, publication, details, version, sizes)
         for shelf in soup.select('.books-row,.books-grid'):
-            if not shelf.find_next_sibling(class_='development-notice'):
+            if not complete and not shelf.find_next_sibling(class_='development-notice'):
                 notice=soup.new_tag('aside',attrs={'class':'development-notice'})
                 notice.append(BeautifulSoup('<p class="eyebrow">The road continues</p><h3>More books in development</h3><p>Sam’s journey continues. Further adventures are in development; publication news will appear here.</p><a href="/news/">Follow the news →</a>','html.parser'))
                 shelf.insert_after(notice)
         if page==ROOT/'index.html':
             head=soup.select_one('.books-row').parent.select_one('.section-head')
-            head.select_one('.eyebrow').string='Published books'
-            head.select_one('h2').string='Start where the road begins.'
-            for a in head.parent.select('a.text-link'):a.string='View published books →'
+            head.select_one('.eyebrow').string='Complete series · All ten books published' if complete else 'Published books'
+            head.select_one('h2').string='The whole journey is here.' if complete else 'Start where the road begins.'
+            for a in head.parent.select('a.text-link'):a.string='Explore all ten books' if complete else 'View published books'
         # Use each book's own illustration above its detail page.
         cover=soup.select_one('img.book-cover')
         if cover:

@@ -1,7 +1,7 @@
 {
   "verified_on": "2026-10-22",
   "series_url": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
-  "notes": "Amazon Journey series lists four published titles. Books 1–3 edition verification is retained from October 22; Book 4 Kindle and paperback were individually verified on October 31. Books 5–10 remain forthcoming. The author-supplied B0H8WDL283 link was checked and belongs to The Scarecrows Know Your Name (Seer Frights #2); it is not used for Journey. Current cover export provenance is in data/journey-artwork.json. Reader-facing text and all reader maps are retained.",
+  "notes": "The author confirmed on November 30, 2026 that the ten-book Journey series is complete and all ten books are published in Kindle and paperback. The author supplied the Amazon series listings for both formats. Existing direct edition links for Books 1–4 are retained. Books 5–10 link to the author-supplied format-specific series listings and are explicitly labeled as series links; individual edition ASINs were not independently retrieved. Current cover export provenance is in data/journey-artwork.json. Reader maps and story text are retained.",
   "books": [
     {
       "number": 1,
@@ -10,9 +10,10 @@
       "cover": "/assets/covers/book01.webp",
       "kindle": "https://www.amazon.com/dp/B0HJ9Y249Y",
       "paperback": "https://www.amazon.com/dp/B0HJCQ6622",
-      "source_art": "book01/images-print/cover-print-ready-no-barcode.png",
+      "source_art": "book01/images-print/cover-front.png",
       "source_copy": "book01/images-print/cover-copy.txt",
-      "status": "published"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30"
     },
     {
       "number": 2,
@@ -21,9 +22,10 @@
       "cover": "/assets/covers/book02.webp",
       "kindle": "https://www.amazon.com/dp/B0HJMKLXGK",
       "paperback": "https://www.amazon.com/dp/B0HJSJR6CQ",
-      "source_art": "book02/images-print/cover-print-ready-no-barcode.png",
+      "source_art": "book02/images-print/cover-front.png",
       "source_copy": "book02/images-print/cover-copy.txt",
-      "status": "published"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30"
     },
     {
       "number": 3,
@@ -32,9 +34,10 @@
       "cover": "/assets/covers/book03.webp",
       "kindle": "https://www.amazon.com/dp/B0HK11M43B",
       "paperback": "https://www.amazon.com/dp/B0HK1869GB",
-      "source_art": "book03/images-print/cover-print-ready-no-barcode.png",
+      "source_art": "book03/images-print/cover-front.png",
       "source_copy": "book03/images-print/cover-copy.txt",
-      "status": "published"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30"
     },
     {
       "number": 4,
@@ -43,7 +46,7 @@
       "cover": "/assets/covers/book04.webp",
       "kindle": "https://www.amazon.com/dp/B0HPY1Y6KK",
       "paperback": "https://www.amazon.com/dp/B0HPYBK1L9",
-      "source_art": "book04/images-print/cover-print-ready-no-barcode.png",
+      "source_art": "book04/images-print/cover-front.png",
       "source_copy": "book04/images-print/cover-copy.txt",
       "status": "published",
       "announced_on": "2026-10-31",
@@ -52,74 +55,94 @@
         "kindle": "The Road Through Blackwood: Book 4 of Journey; B. Carter; Kindle Edition; Buy now with 1-Click visible.",
         "paperback": "The Road Through Blackwood: Book 4 of Journey; B. Carter; Paperback; ISBN 9798950268335; In Stock and Add to Cart visible.",
         "series": "Journey series page lists four books; both Book 4 edition links match the title."
-      }
+      },
+      "publication_confirmed_on": "2026-11-30"
     },
     {
       "number": 5,
       "slug": "the-mountain-mile",
       "title": "The Mountain Mile",
       "cover": "/assets/covers/book05.webp",
-      "kindle": null,
-      "paperback": null,
-      "source_art": "book05/images-print/cover-print-ready-no-barcode.png",
+      "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback",
+      "source_art": "book05/images-print/cover-front.png",
       "source_copy": "book05/images-print/cover-copy.txt",
-      "status": "forthcoming"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30",
+      "edition_link_scope": "series"
     },
     {
       "number": 6,
       "slug": "the-people-who-stayed",
       "title": "The People Who Stayed",
       "cover": "/assets/covers/book06.webp",
-      "kindle": null,
-      "paperback": null,
-      "source_art": "book06/images-print/cover-print-ready-no-barcode.png",
+      "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback",
+      "source_art": "book06/images-print/cover-front.png",
       "source_copy": "book06/images-print/cover-copy.txt",
-      "status": "forthcoming"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30",
+      "edition_link_scope": "series"
     },
     {
       "number": 7,
       "slug": "the-broken-map",
       "title": "The Broken Map",
       "cover": "/assets/covers/book07.webp",
-      "kindle": null,
-      "paperback": null,
-      "source_art": "book07/images-print/cover-print-ready-no-barcode.png",
+      "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback",
+      "source_art": "book07/images-print/cover-front.png",
       "source_copy": "book07/images-print/cover-copy.txt",
-      "status": "forthcoming"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30",
+      "edition_link_scope": "series"
     },
     {
       "number": 8,
       "slug": "the-far-side-of-the-pass",
       "title": "The Far Side of the Pass",
       "cover": "/assets/covers/book08.webp",
-      "kindle": null,
-      "paperback": null,
-      "source_art": "book08/images-print/cover-print-ready-no-barcode.png",
+      "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback",
+      "source_art": "book08/images-print/cover-front.png",
       "source_copy": "book08/images-print/cover-copy.txt",
-      "status": "forthcoming"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30",
+      "edition_link_scope": "series"
     },
     {
       "number": 9,
       "slug": "the-first-marker",
       "title": "The First Marker",
       "cover": "/assets/covers/book09.webp",
-      "kindle": null,
-      "paperback": null,
-      "source_art": "book09/images-print/cover-print-ready-no-barcode.png",
+      "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback",
+      "source_art": "book09/images-print/cover-front.png",
       "source_copy": "book09/images-print/cover-copy.txt",
-      "status": "forthcoming"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30",
+      "edition_link_scope": "series"
     },
     {
       "number": 10,
       "slug": "where-the-road-begins",
       "title": "Where the Road Begins",
       "cover": "/assets/covers/book10.webp",
-      "kindle": null,
-      "paperback": null,
-      "source_art": "book10/images-print/cover-print-ready-no-barcode.png",
+      "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+      "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback",
+      "source_art": "book10/images-print/cover-front.png",
       "source_copy": "book10/images-print/cover-copy.txt",
-      "status": "forthcoming"
+      "status": "published",
+      "publication_confirmed_on": "2026-11-30",
+      "edition_link_scope": "series"
     }
   ],
-  "updated_on": "2026-10-31"
+  "updated_on": "2026-11-30",
+  "series_complete": true,
+  "series_links": {
+    "kindle": "https://www.amazon.com/dp/B0HJB3JWBH?binding=kindle_edition",
+    "paperback": "https://www.amazon.com/dp/B0HJB3JWBH?binding=paperback"
+  },
+  "completion_announced_on": "2026-11-30",
+  "publication_confirmed_on": "2026-11-30"
 }
