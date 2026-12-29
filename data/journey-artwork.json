@@ -1,135 +1,135 @@
 {
-  "source": "C:\\SEERJOURNEYS",
+  "source": "C:\\SeerPress\\SEERJOURNEY",
   "books": [
     {
       "number": 1,
       "cover": "/assets/covers/book01.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book01/images-print/cover-front.png",
-      "source_cover_sha256": "5583691c9b5873861a03475213f4c31b2bafda0077af9e4221f6479a08833a4c",
+      "source_cover": "book01/kdp-export/mile-twenty-four-cover-front.jpg",
+      "source_cover_sha256": "611e9510c0747d46be11248320e4f2aeab69aee0178a7890e485893c31bf0624",
       "artwork": "/assets/scenes/book01.webp",
-      "source_art": "book01/images-print/background-art-master.png",
-      "source_art_sha256": "22e0b9a4d504b7037bbdfaa10679b99b2be2c6cdaa72104d5fc3106e2e9a16ab"
+      "source_art": "book01/images-print/background.png",
+      "source_art_sha256": "40cd5a2327666ed5b217e4b0d995ca90b95bec10a9f3ed69e314e4eb0fa2d878"
     },
     {
       "number": 2,
       "cover": "/assets/covers/book02.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book02/images-print/cover-front.png",
-      "source_cover_sha256": "e3385f48ab32dc2471d6262091593ae145d6099aa7a31a419a3e668bb64427c3",
+      "source_cover": "book02/kdp-export/the-bridge-beyond-the-end-cover-front.jpg",
+      "source_cover_sha256": "61382efc05925011fa9e0396f632526f5bddc43e7f29e0fc8b83c376dd65d2a9",
       "artwork": "/assets/scenes/book02.webp",
-      "source_art": "book02/images-print/background-art-master.png",
-      "source_art_sha256": "fd5969aa1726a64b619a422de69e607d5ff2d71a95661105223c5bee4537099b"
+      "source_art": "book02/images-print/background.png",
+      "source_art_sha256": "b32282bebd3293d1baa736678b27f28cd5748a0596e61ae342ac09483587943b"
     },
     {
       "number": 3,
       "cover": "/assets/covers/book03.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book03/images-print/cover-front.png",
-      "source_cover_sha256": "c4fcf2bd97e29676b3cce7a50b4cc65f84f323f9c03cf59771e04366bdf2525e",
+      "source_cover": "book03/kdp-export/the-town-off-the-map-cover-front.jpg",
+      "source_cover_sha256": "c472d44d306c0733ea9b59403b9f2827dab89e576b0b84d45feb74c02f2688a6",
       "artwork": "/assets/scenes/book03.webp",
-      "source_art": "book03/images-print/background-art-master.png",
-      "source_art_sha256": "fcf27998d05f6eef3189cb220ac6d004d65be27ad3d769880dbc6bbfd3f19bd4"
+      "source_art": "book03/images-print/background.png",
+      "source_art_sha256": "2731520358ac856435a289fcb78aed41b8521feb82f9612a8c4f86ba9c77260b"
     },
     {
       "number": 4,
       "cover": "/assets/covers/book04.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book04/images-print/cover-front.png",
-      "source_cover_sha256": "ca49e1ee1a0bce2f0324643ed69ac2ee7f6f5b8ac7c1dcafb30d285e04a6061d",
+      "source_cover": "book04/kdp-export/the-road-through-blackwood-cover-front.jpg",
+      "source_cover_sha256": "0fcbf20e3abb69e739e5ca50dbb616eadad3a6a3ae0f18b35d99232e2cd49e55",
       "artwork": "/assets/scenes/book04.webp",
-      "source_art": "book04/images-print/background-art-master.png",
-      "source_art_sha256": "1087f52f9abab0752a01475cbacb7d4e505b63640446f51119f8e9d09e5d1bfc"
+      "source_art": "book04/images-print/background.png",
+      "source_art_sha256": "a0dd1edf6728ea36d6bedb4b44e88d48b24ab157c46a724d1d49a638c31f0fca"
     },
     {
       "number": 5,
       "cover": "/assets/covers/book05.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book05/images-print/cover-front.png",
-      "source_cover_sha256": "bc56422efea90a038a8105fcb3fcf54a9b5732c9b2bb6b2d7e8e183a5517f850",
+      "source_cover": "book05/kdp-export/the-mountain-mile-cover-front.jpg",
+      "source_cover_sha256": "07a7291db8f81a9ba37874afced0897cb89d15504b30920ca9a65934ce885d6d",
       "artwork": "/assets/scenes/book05.webp",
-      "source_art": "book05/images-print/background-art-master.png",
-      "source_art_sha256": "5088793199f99472415bbf1873ccd298c572d6cf6bbb4d32c84f91a7453bfc2e"
+      "source_art": "book05/images-print/background.png",
+      "source_art_sha256": "a0d755a6e0210711eba2ae52f2997507e194f7f5785f6cace5844d30b89168f7"
     },
     {
       "number": 6,
       "cover": "/assets/covers/book06.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book06/images-print/cover-front.png",
-      "source_cover_sha256": "c5d9da3052a5e416174a1e485948001e65a4dff8159420eda8bf017d46aca539",
+      "source_cover": "book06/kdp-export/the-people-who-stayed-cover-front.jpg",
+      "source_cover_sha256": "8881ac40d123dbd601db75c09518f4a63957c3af1dbcdbf98805fcc1ccd32f0b",
       "artwork": "/assets/scenes/book06.webp",
-      "source_art": "book06/images-print/background-art-master.png",
-      "source_art_sha256": "e14632ae055720c057b24e6194b3f87e0f3b035c73f54aea7e57e4cbeadd34e3"
+      "source_art": "book06/images-print/background.png",
+      "source_art_sha256": "47c2cb3391e221bd317e1543cbbed9b35366b4b4eca1b3effeb2d66305ac0cb6"
     },
     {
       "number": 7,
       "cover": "/assets/covers/book07.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book07/images-print/cover-front.png",
-      "source_cover_sha256": "acbf2f69eb4297fe1ce31c33570bebe9ccc2f381d4e218e833e0d059ad98090e",
+      "source_cover": "book07/kdp-export/the-broken-map-cover-front.jpg",
+      "source_cover_sha256": "ffc2ddd20a5c8df46cdeb061e8d61d1122cdee31a76c52491c54245331a4b402",
       "artwork": "/assets/scenes/book07.webp",
-      "source_art": "book07/images-print/background-art-master.png",
-      "source_art_sha256": "e219275127d1a2556e238d9f100cdfdd31e4177b964fbaed71d19d6c820a2be7"
+      "source_art": "book07/images-print/background.png",
+      "source_art_sha256": "e489f1a4f381e35d6ef541efd577f5b02ea7ae77d0ab48f2b79fa16ef90fc6f2"
     },
     {
       "number": 8,
       "cover": "/assets/covers/book08.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book08/images-print/cover-front.png",
-      "source_cover_sha256": "2c5d871c336ffe41f09a564e510d63a237b6fec678f0cebad3dd82d4f73c3fb5",
+      "source_cover": "book08/kdp-export/the-far-side-of-the-pass-cover-front.jpg",
+      "source_cover_sha256": "6cd5a17b1ef2873e488bc30eaeec5e5511e2c84b3caf741460d55437d78c6999",
       "artwork": "/assets/scenes/book08.webp",
-      "source_art": "book08/images-print/background-art-master.png",
-      "source_art_sha256": "91b180a4629961b69c2ac9709ae3ab3e921d5c7e48f509bb8b16cfa5e1112a24"
+      "source_art": "book08/images-print/background.png",
+      "source_art_sha256": "8edf6e5b3b114906135a320d93fd63853ba0d64db4bd243a321b7c23543b0ac2"
     },
     {
       "number": 9,
       "cover": "/assets/covers/book09.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book09/images-print/cover-front.png",
-      "source_cover_sha256": "65c53c1f38280488c4e6d9dd9f1725affafa10e0a58c59f900444c4dc8fc0438",
+      "source_cover": "book09/kdp-export/the-first-marker-cover-front.jpg",
+      "source_cover_sha256": "2160fe4f9396c8e05e8baac6171fceaa73dca8a90924f0b62984ed3333c3d5bf",
       "artwork": "/assets/scenes/book09.webp",
-      "source_art": "book09/images-print/background-art-master.png",
-      "source_art_sha256": "8897d8aab7106600b9d47015d8903f19d8f272a200b4df9ee2448454f606f24e"
+      "source_art": "book09/images-print/background.png",
+      "source_art_sha256": "a1ffeb219da8692b2e0839bcab65397fe892b387287cd37160ab03baca79c28c"
     },
     {
       "number": 10,
       "cover": "/assets/covers/book10.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book10/images-print/cover-front.png",
-      "source_cover_sha256": "cf21b77e5476fda5114d6c86c8071c81608f390aa0da44f48d3b4123c251fc20",
+      "source_cover": "book10/kdp-export/where-the-road-begins-cover-front.jpg",
+      "source_cover_sha256": "0b212f8b336f2823a63cc5c6b553fc82dcb977ab88890af699e6a383eaacaa8f",
       "artwork": "/assets/scenes/book10.webp",
-      "source_art": "book10/images-print/background-art-master.png",
-      "source_art_sha256": "054ca0c2c9d8d51f9725b8a33470f51771e523eafa9a40c095c05c36484b7990"
+      "source_art": "book10/images-print/background.png",
+      "source_art_sha256": "834d4b6917b1aaf071146523ad31ddf59c75f7b83b090a496c8a3ba95622308a"
     }
   ]
 }

@@ -1,0 +1,308 @@
+{
+  "refreshed_at": "2026-12-29T10:05:30.370696-05:00",
+  "source": "C:\\SeerPress\\SEERJOURNEY",
+  "series": "journey",
+  "updated_books": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "retained_books_without_new_exports": [],
+  "assets": [
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book01\\kdp-export\\mile-twenty-four-cover-front.jpg",
+      "source_sha256": "611e9510c0747d46be11248320e4f2aeab69aee0178a7890e485893c31bf0624",
+      "asset": "assets/covers/book01.webp",
+      "sha256": "52165b77e83ca7632f223ab79b29cd56ece4ef5b230036e02d785c2ed7110598",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book02\\kdp-export\\the-bridge-beyond-the-end-cover-front.jpg",
+      "source_sha256": "61382efc05925011fa9e0396f632526f5bddc43e7f29e0fc8b83c376dd65d2a9",
+      "asset": "assets/covers/book02.webp",
+      "sha256": "1f51d103e1eb48856dc0b3a1e01b7af3ede0c33b45e6ebbc62e385a6e6fd829b",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book03\\kdp-export\\the-town-off-the-map-cover-front.jpg",
+      "source_sha256": "c472d44d306c0733ea9b59403b9f2827dab89e576b0b84d45feb74c02f2688a6",
+      "asset": "assets/covers/book03.webp",
+      "sha256": "ae7679d1498e383d6808e1a0d65a3b6835b7a68486fbf5f98f9658a10ebe6beb",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book04\\kdp-export\\the-road-through-blackwood-cover-front.jpg",
+      "source_sha256": "0fcbf20e3abb69e739e5ca50dbb616eadad3a6a3ae0f18b35d99232e2cd49e55",
+      "asset": "assets/covers/book04.webp",
+      "sha256": "2e658f0d43a8feea685640100dcca34d1fd8df6f44f836f1dab24313c7c67468",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book05\\kdp-export\\the-mountain-mile-cover-front.jpg",
+      "source_sha256": "07a7291db8f81a9ba37874afced0897cb89d15504b30920ca9a65934ce885d6d",
+      "asset": "assets/covers/book05.webp",
+      "sha256": "308ec3defaf2f108fa66854a7d31ec835171ff6dc93dfc3bb761d368c9434f6f",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book06\\kdp-export\\the-people-who-stayed-cover-front.jpg",
+      "source_sha256": "8881ac40d123dbd601db75c09518f4a63957c3af1dbcdbf98805fcc1ccd32f0b",
+      "asset": "assets/covers/book06.webp",
+      "sha256": "18c68191f1bf3bcf2467d224b418ec80b7d8ada890392fdf159c1717979747f2",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book07\\kdp-export\\the-broken-map-cover-front.jpg",
+      "source_sha256": "ffc2ddd20a5c8df46cdeb061e8d61d1122cdee31a76c52491c54245331a4b402",
+      "asset": "assets/covers/book07.webp",
+      "sha256": "2a0070b418d9f4edac4ee8d68955c66b3b6190cba8b094224f35c2e8ff9c101d",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 8,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book08\\kdp-export\\the-far-side-of-the-pass-cover-front.jpg",
+      "source_sha256": "6cd5a17b1ef2873e488bc30eaeec5e5511e2c84b3caf741460d55437d78c6999",
+      "asset": "assets/covers/book08.webp",
+      "sha256": "93b89eb24b9fa43cc2ae4d4e00d9905f2e285499da23e17e4ea11fa3aad3cf84",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 9,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book09\\kdp-export\\the-first-marker-cover-front.jpg",
+      "source_sha256": "2160fe4f9396c8e05e8baac6171fceaa73dca8a90924f0b62984ed3333c3d5bf",
+      "asset": "assets/covers/book09.webp",
+      "sha256": "8d87042264c0b17b6dc36f20b30caf41129c5ad5801f8c0ccce4f71db5111214",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 10,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book10\\kdp-export\\where-the-road-begins-cover-front.jpg",
+      "source_sha256": "0b212f8b336f2823a63cc5c6b553fc82dcb977ab88890af699e6a383eaacaa8f",
+      "asset": "assets/covers/book10.webp",
+      "sha256": "71c6539fdf233fa5dcb60ffaac48b8482b3c128ac2828f8b9b31967f2b4e229d",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book01\\images-print\\background.png",
+      "source_sha256": "40cd5a2327666ed5b217e4b0d995ca90b95bec10a9f3ed69e314e4eb0fa2d878",
+      "asset": "assets/hero-road.webp",
+      "sha256": "6883161ab4a23ba55ddc164c64433ce18a656e3b0a6cf19e078f80b0db035224",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book01\\images-print\\background.png",
+      "source_sha256": "40cd5a2327666ed5b217e4b0d995ca90b95bec10a9f3ed69e314e4eb0fa2d878",
+      "asset": "assets/scenes/book01.webp",
+      "sha256": "6883161ab4a23ba55ddc164c64433ce18a656e3b0a6cf19e078f80b0db035224",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book02\\images-print\\background.png",
+      "source_sha256": "b32282bebd3293d1baa736678b27f28cd5748a0596e61ae342ac09483587943b",
+      "asset": "assets/scenes/book02.webp",
+      "sha256": "9e9e68bc45d71f6a82b778fe76448738588d73bcf85a05937193125262a96298",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book03\\images-print\\background.png",
+      "source_sha256": "2731520358ac856435a289fcb78aed41b8521feb82f9612a8c4f86ba9c77260b",
+      "asset": "assets/scenes/book03.webp",
+      "sha256": "a73987d5e3c095fbe44daa5c76e955b617c02ac5570b60d1214770ee7b8b4677",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book04\\images-print\\background.png",
+      "source_sha256": "a0dd1edf6728ea36d6bedb4b44e88d48b24ab157c46a724d1d49a638c31f0fca",
+      "asset": "assets/scenes/book04.webp",
+      "sha256": "77cf6b773cfd3a6ee2f89c1a14d9a362e93d6eae8c1ade92a7c0a25a47134267",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book05\\images-print\\background.png",
+      "source_sha256": "a0d755a6e0210711eba2ae52f2997507e194f7f5785f6cace5844d30b89168f7",
+      "asset": "assets/scenes/book05.webp",
+      "sha256": "353a3e348a373be7278997d6ed979dbf05dbfe931b39faefb195b8b4d798b5cb",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book06\\images-print\\background.png",
+      "source_sha256": "47c2cb3391e221bd317e1543cbbed9b35366b4b4eca1b3effeb2d66305ac0cb6",
+      "asset": "assets/scenes/book06.webp",
+      "sha256": "39f1f5dce83beb4391d6e2a2a099200d5f84cdf89f5a43457683e630599bac58",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book07\\images-print\\background.png",
+      "source_sha256": "e489f1a4f381e35d6ef541efd577f5b02ea7ae77d0ab48f2b79fa16ef90fc6f2",
+      "asset": "assets/scenes/book07.webp",
+      "sha256": "990aaea04db38a4be8972caf8f06f6bf6aebd8e1e88947754d3a3b81d53bc697",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 8,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book08\\images-print\\background.png",
+      "source_sha256": "8edf6e5b3b114906135a320d93fd63853ba0d64db4bd243a321b7c23543b0ac2",
+      "asset": "assets/scenes/book08.webp",
+      "sha256": "86e3f1e3ea1eae599d18777c9db5bcad13ceb109d0725a5b55f6966b7bb4fdbc",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 9,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book09\\images-print\\background.png",
+      "source_sha256": "a1ffeb219da8692b2e0839bcab65397fe892b387287cd37160ab03baca79c28c",
+      "asset": "assets/scenes/book09.webp",
+      "sha256": "067ef7076eb54f61cd8f0467a32c30ec864cf1ff75bc4d15b6397374d72f5f88",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 10,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book10\\images-print\\background.png",
+      "source_sha256": "834d4b6917b1aaf071146523ad31ddf59c75f7b83b090a496c8a3ba95622308a",
+      "asset": "assets/scenes/book10.webp",
+      "sha256": "de58ac4ecbf949571f4cb5b33509b25e8fb43e88c34404b575096fbe0cc7e6df",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book01\\kdp-export\\mile-twenty-four-cover-front.jpg",
+      "source_sha256": "611e9510c0747d46be11248320e4f2aeab69aee0178a7890e485893c31bf0624",
+      "asset": "assets/seer-collections/covers/journey.webp",
+      "sha256": "7cf0ca2f64d0a83a665e9774a824cb013d8a9b2432adfdb84b406cbc23174550",
+      "size": [
+        400,
+        618
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book01\\images-print\\background.png",
+      "source_sha256": "40cd5a2327666ed5b217e4b0d995ca90b95bec10a9f3ed69e314e4eb0fa2d878",
+      "asset": "assets/seer-collections/journey-20261022.webp",
+      "sha256": "2509df13cc55551686a7a5bda3ba7e0c1431b9cef3e3da621aa9f10961ca9266",
+      "size": [
+        1672,
+        940
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERJOURNEY\\book01\\images-print\\background.png",
+      "source_sha256": "40cd5a2327666ed5b217e4b0d995ca90b95bec10a9f3ed69e314e4eb0fa2d878",
+      "asset": "assets/seer-collections/journey-20261026.webp",
+      "sha256": "6883161ab4a23ba55ddc164c64433ce18a656e3b0a6cf19e078f80b0db035224",
+      "size": [
+        1600,
+        1000
+      ]
+    }
+  ]
+}
